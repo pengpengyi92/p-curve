@@ -11,6 +11,14 @@
 **[一键打开 Curve 总览](https://pengpengyi92.github.io/p-curve/curve/)** ·
 [HTML source](curve/index.html) · [Local one-click](curve/OPEN_OVERVIEW.cmd)
 
+## Related Research Laboratory — Rates Bond Quant
+
+P-Curve compares observed yields across dates, maturities and quote conventions.
+In the independent [Rates Bond Quant laboratory](https://ficc-rates-bond-quant.pages.dev/),
+change a bond's yield and compare the resulting price move with duration, convexity
+and DV01 approximations. These are teaching scenarios, not executable quotes.
+[Inspect the laboratory source](https://github.com/pengpengyi92/rates-bond-quant).
+
 ## Global sovereign yield curves
 
 **2026 observations · Compiled: `2026-11-19T02:08:12+08:00`.**
