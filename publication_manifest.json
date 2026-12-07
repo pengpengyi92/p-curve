@@ -14,7 +14,8 @@
     "fixed_cashflow_pv",
     "parallel_dv01",
     "key_rate_zero_node_risk",
-    "dated_sovereign_curve_archive"
+    "dated_sovereign_curve_archive",
+    "interactive_curve_playground"
   ],
   "reviewed_webp_sha256": {
     "assets/p-curve-ficc-lab.webp": "f975e2f246e1de918d811c6f84fabca5a54367351e39362ca4c8772a5ac010f1"
@@ -141,6 +142,10 @@
     "curve/emerging/20261114T155232Z/index.html",
     "curve/emerging/china/20261114T155232Z/index.html",
     "tests/test_grouped_curve_archive.py",
-    "update/2026-11-14-global-sovereign-yield-curves.md"
+    "update/2026-11-14-global-sovereign-yield-curves.md",
+    "curve/playground/index.html",
+    "tests/test_curve_playground.py",
+    "log/2026-12-08_curve_playground.md",
+    "paper/2026-12-02_ECONOMIC_WORLD_MODELS_AND_FICC_READING_NOTE.md"
   ]
 }

@@ -69,6 +69,17 @@ External implementations are **references only** in v0.1.0: they are not runtime
 dependencies, code donors, or measured comparison baselines. Any future copying
 requires a separate compatibility/attribution review before merging.
 
+### Interactive presentation extension — 2026-12-08
+
+The owner approved the Curve Playground preview for merge. The allowed scope is
+original client-side line drawing, elementary basis-point comparisons, presets,
+benchmark hide/reveal, local PNG export, and a user-initiated share link.
+Only the existing rights-reviewed 2026-11-13 US Treasury par snapshot is
+reused; the archived files are unchanged. Shared links contain hypothetical
+node values in a URL fragment, with no backend storage or automatic post.
+The pinned draggable-line precedent is recorded separately; no external code
+is imported. No forecast, calibration, trading or private-data scope expands.
+
 ## Honest frontier positioning
 
 We aim to contribute to current FICC research through reproducibility, careful

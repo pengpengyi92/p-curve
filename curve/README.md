@@ -5,6 +5,8 @@
 **[一键打开总览 / Open overview](https://pengpengyi92.github.io/p-curve/curve/)** ·
 [HTML source](index.html) · [Local one-click launcher](OPEN_OVERVIEW.cmd)
 
+**[🎮 Curve Playground / Draw your own curve](https://pengpengyi92.github.io/p-curve/curve/playground/)** · [HTML source](playground/index.html). Compare a hypothetical sketch with the dated UST benchmark, save a PNG, or share a replayable link on X.
+
 **Author: pengyi** — curated and visualized by pengyi; source institutions remain
 the authors/providers of their data. “What a beautiful curve.” is a subjective
 editorial note, not a pricing or investment conclusion.

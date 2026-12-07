@@ -91,3 +91,7 @@ This clears the same-topic precedent gate for sourced dated-curve records, not
 rights to market data. P-Curve's offline renderer is original; no OpenBB code,
 dependencies, fixtures or data are imported. Source-by-source display decisions
 remain separate and are recorded in the archive DATA_LICENSES document.
+
+## Interactive curve playground — 2026-12-08
+
+[Apache ECharts examples, pinned commit 88ca004030e999073a15303e5fe32462b8fefae2](https://github.com/apache/echarts-examples/tree/88ca004030e999073a15303e5fe32462b8fefae2) · [draggable line implementation](https://github.com/apache/echarts-examples/blob/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/line-draggable.ts) · [Apache-2.0 license](https://github.com/apache/echarts-examples/blob/88ca004030e999073a15303e5fe32462b8fefae2/LICENSE). The example uses draggable graphic circles and coordinate conversion to edit line nodes. This establishes a UI precedent only; no upstream code was copied, installed or executed. P-Curve implements its own sketch canvas, arithmetic comparison and PNG/URL sharing using its existing public UST snapshot. This does not authorize any new financial model, market feed or private material.

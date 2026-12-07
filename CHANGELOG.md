@@ -1,5 +1,11 @@
 # Changelog
 
+## Curve Playground — 2026-12-08 (Python package remains 0.2.1)
+
+- Add an independent, mobile-friendly curve-drawing game with the existing 14-node archived UST reference, presets, hide/reveal, and bp comparisons.
+- Add Save Card PNG and Share on X with a replayable sketch URL; no automatic post.
+- Add README and overview navigation, a pinned UI precedent and offline contracts. Immutable archives remain unchanged.
+
 ## Expanded 2026 sovereign coverage — 2026-11-19 (package remains 0.2.1)
 
 - Replace all seven README charts with an expanded, dated 2026 edition.

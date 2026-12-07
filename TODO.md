@@ -1,5 +1,10 @@
 # Verifiable priorities
 
+## P1 — Curve Playground (2026-12-08)
+
+- [x] Add the standalone drawing game, archive comparison, PNG export, replayable X share link and navigation.
+- [ ] Confirm hosted Pages availability and real X composer behavior; measure adoption separately. No automated posting or live-feed claim.
+
 ## P1 — regional sovereign portfolio (2026-11-19)
 
 - [x] Expand to selected observations from the full published part of 2026 and
