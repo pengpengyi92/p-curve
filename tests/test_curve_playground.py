@@ -31,7 +31,7 @@ class CurvePlaygroundTests(unittest.TestCase):
             self.assertIn(token, html)
         self.assertNotRegex(html, r"<script\s+src=")
         self.assertIn("curve/playground/", (ROOT / "README.md").read_text(encoding="utf-8"))
-        self.assertIn('href="playground/"', (ROOT / "curve/index.html").read_text(encoding="utf-8"))
+        self.assertIn('href="playground/index.html"', (ROOT / "curve/index.html").read_text(encoding="utf-8"))
         manifest = json.loads((ROOT / "publication_manifest.json").read_text(encoding="utf-8"))
         self.assertIn("curve/playground/index.html", manifest["files"])
         self.assertIn("interactive_curve_playground", manifest["approved_topics"])
