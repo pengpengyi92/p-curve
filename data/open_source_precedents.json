@@ -29,7 +29,9 @@
         "openbb_platform/providers/ecb/openbb_ecb/models/yield_curve.py",
         "openbb_platform/providers/federal_reserve/openbb_federal_reserve/models/yield_curve.py"
       ],
-      "covered_topics": ["dated_sovereign_curve_archive"],
+      "covered_topics": [
+        "dated_sovereign_curve_archive"
+      ],
       "relationship": "TOPIC_PRECEDENT_ONLY_NOT_DEPENDENCY_NOT_BENCHMARK",
       "code_copied": false,
       "upstream_tests_executed": false,
@@ -47,7 +49,9 @@
         "nelson_siegel_svensson/ns.py",
         "nelson_siegel_svensson/nss.py"
       ],
-      "covered_topics": ["ns_nss_given_parameters"],
+      "covered_topics": [
+        "ns_nss_given_parameters"
+      ],
       "relationship": "TOPIC_PRECEDENT_ONLY_NOT_DEPENDENCY_NOT_BENCHMARK",
       "code_copied": false,
       "upstream_tests_executed": false,
@@ -65,7 +69,11 @@
         "ql/termstructures/yieldtermstructure.cpp",
         "ql/pricingengines/bond/bondfunctions.cpp"
       ],
-      "covered_topics": ["period_forward", "fixed_cashflow_pv", "related_bond_basis_point_risk"],
+      "covered_topics": [
+        "period_forward",
+        "fixed_cashflow_pv",
+        "related_bond_basis_point_risk"
+      ],
       "relationship": "TOPIC_PRECEDENT_ONLY_NOT_DEPENDENCY_NOT_BENCHMARK",
       "code_copied": false,
       "upstream_tests_executed": false,
@@ -80,9 +88,18 @@
       "license_label": "GPL v3 text plus GPL-3.0-or-later declaration in pyproject.toml",
       "license_path": "LICENSE",
       "license_metadata_path": "pyproject.toml",
-      "implementation_paths": ["financepy/products/bonds/bond.py"],
-      "observed_symbols": ["Bond.dv01", "Bond.key_rate_durations_zero_tent", "Bond.key_rate_durations"],
-      "covered_topics": ["parallel_dv01", "key_rate_zero_node_risk"],
+      "implementation_paths": [
+        "financepy/products/bonds/bond.py"
+      ],
+      "observed_symbols": [
+        "Bond.dv01",
+        "Bond.key_rate_durations_zero_tent",
+        "Bond.key_rate_durations"
+      ],
+      "covered_topics": [
+        "parallel_dv01",
+        "key_rate_zero_node_risk"
+      ],
       "relationship": "TOPIC_PRECEDENT_ONLY_NOT_DEPENDENCY_NOT_BENCHMARK",
       "code_copied": false,
       "upstream_tests_executed": false,
@@ -101,22 +118,105 @@
         "modules/market/src/main/java/com/opengamma/strata/market/curve/interpolator/LinearCurveInterpolator.java",
         "modules/pricer/src/main/java/com/opengamma/strata/pricer/DiscountingPaymentPricer.java"
       ],
-      "covered_topics": ["continuous_zero_discount_factor", "linear_zero_interpolation", "fixed_cashflow_pv", "curve_parameter_sensitivity"],
+      "covered_topics": [
+        "continuous_zero_discount_factor",
+        "linear_zero_interpolation",
+        "fixed_cashflow_pv",
+        "curve_parameter_sensitivity"
+      ],
       "relationship": "TOPIC_PRECEDENT_ONLY_NOT_DEPENDENCY_NOT_BENCHMARK",
       "code_copied": false,
       "upstream_tests_executed": false,
       "limitations": "Public interpolation/payment/sensitivity topics are precedents, not proof that P-Curve matches Strata calibration, calendars, day counts or analytic sensitivities."
+    },
+    {
+      "id": "echarts_draggable_line",
+      "canonical_url": "https://github.com/apache/echarts-examples",
+      "default_branch_at_review": "gh-pages",
+      "reviewed_commit": "88ca004030e999073a15303e5fe32462b8fefae2",
+      "reviewed_at": "2026-12-08",
+      "license_spdx": "Apache-2.0",
+      "license_label": "Apache License 2.0 (pinned root LICENSE inspected)",
+      "license_path": "LICENSE",
+      "implementation_paths": [
+        "public/examples/ts/line-draggable.ts"
+      ],
+      "covered_topics": [
+        "interactive_curve_playground"
+      ],
+      "relationship": "TOPIC_PRECEDENT_ONLY_NOT_DEPENDENCY_NOT_BENCHMARK",
+      "code_copied": false,
+      "upstream_tests_executed": false,
+      "limitations": "Drag-based line-node editing is the UI precedent, not a financial method or data license. P-Curve uses its own Canvas code, the previously approved UST archive, and native browser PNG export and X intent."
     }
   ],
   "topic_gates": [
-    {"topic": "dated_sovereign_curve_archive", "sources": ["openbb_curve_archive"], "status": "PRECEDENT_FOUND"},
-    {"topic": "ns_nss_given_parameters", "sources": ["nelson_siegel_svensson"], "status": "PRECEDENT_FOUND"},
-    {"topic": "continuous_zero_discount_factor", "sources": ["strata"], "status": "PRECEDENT_FOUND"},
-    {"topic": "period_forward", "sources": ["quantlib"], "status": "PRECEDENT_FOUND"},
-    {"topic": "linear_zero_interpolation", "sources": ["strata"], "status": "PRECEDENT_FOUND"},
-    {"topic": "fixed_cashflow_pv", "sources": ["strata", "quantlib"], "status": "PRECEDENT_FOUND"},
-    {"topic": "parallel_dv01", "sources": ["financepy", "quantlib"], "status": "PRECEDENT_FOUND"},
-    {"topic": "key_rate_zero_node_risk", "sources": ["financepy", "strata"], "status": "PRECEDENT_FOUND"}
+    {
+      "topic": "dated_sovereign_curve_archive",
+      "sources": [
+        "openbb_curve_archive"
+      ],
+      "status": "PRECEDENT_FOUND"
+    },
+    {
+      "topic": "ns_nss_given_parameters",
+      "sources": [
+        "nelson_siegel_svensson"
+      ],
+      "status": "PRECEDENT_FOUND"
+    },
+    {
+      "topic": "continuous_zero_discount_factor",
+      "sources": [
+        "strata"
+      ],
+      "status": "PRECEDENT_FOUND"
+    },
+    {
+      "topic": "period_forward",
+      "sources": [
+        "quantlib"
+      ],
+      "status": "PRECEDENT_FOUND"
+    },
+    {
+      "topic": "linear_zero_interpolation",
+      "sources": [
+        "strata"
+      ],
+      "status": "PRECEDENT_FOUND"
+    },
+    {
+      "topic": "fixed_cashflow_pv",
+      "sources": [
+        "strata",
+        "quantlib"
+      ],
+      "status": "PRECEDENT_FOUND"
+    },
+    {
+      "topic": "parallel_dv01",
+      "sources": [
+        "financepy",
+        "quantlib"
+      ],
+      "status": "PRECEDENT_FOUND"
+    },
+    {
+      "topic": "key_rate_zero_node_risk",
+      "sources": [
+        "financepy",
+        "strata"
+      ],
+      "status": "PRECEDENT_FOUND"
+    },
+    {
+      "topic": "interactive_curve_playground",
+      "sources": [
+        "echarts_draggable_line"
+      ],
+      "status": "PRECEDENT_FOUND"
+    }
   ],
   "future_topic_gate": "UNREVIEWED_HOLD_UNTIL_PUBLIC_PRECEDENT_AND_ALL_OTHER_EXPORT_GATES_PASS",
   "cross_library_accuracy": "UNMEASURED",

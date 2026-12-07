@@ -53,6 +53,13 @@ establish source rights. Same-topic public implementations must be documented.
 Calibration, bootstrap, macro models, live data ingestion, multi-curve and live
 execution remain outside approved scope. Do not promote TODOs to delivered work.
 
+The 2026-12-08 Playground extension is limited to a client-side educational
+sketch against the existing approved UST archive, equal-node absolute gap,
+2s10s arithmetic, PNG export and user-initiated X composer. No new financial
+model, pricing/calibration method, live feed, private data or automatic posting
+is authorized. Its shared URL fragment carries only the user's hypothetical
+nodes and optional guess mode. Frozen observations remain immutable.
+
 ## Curve archive protocol
 
 - `curve/index.html` is the updatable current presentation, not a frozen market

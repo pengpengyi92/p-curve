@@ -11,6 +11,21 @@
 **[一键打开 Curve 总览](https://pengpengyi92.github.io/p-curve/curve/)** ·
 [HTML source](curve/index.html) · [Local one-click](curve/OPEN_OVERVIEW.cmd)
 
+## 🎮 Curve Playground — draw your own yield curve
+
+**[Play now — Draw Your Curve](https://pengpengyi92.github.io/p-curve/curve/playground/)** · [HTML source](curve/playground/index.html)
+
+Bored? Draw a yield curve. Sketch with your mouse or finger, compare all 14
+tenors with an archived U.S. Treasury nominal par curve, or hide the benchmark
+and guess it. Try flat, steep, inverted or random shapes.
+
+- **Save Card:** download your chart as a PNG.
+- **Share on X:** compose a post with a link that recreates your sketch; optionally attach the PNG.
+
+Benchmark: **2026-11-13**, [source and observation metadata](curve/developed/united-states/20261114T155232Z/snapshot.json).
+Hypothetical sketches, not market forecasts or live quotes. No account, server,
+external library or automatic social posting is required.
+
 ## Global sovereign yield curves
 
 **2026 observations · Compiled: `2026-11-19T02:08:12+08:00`.**

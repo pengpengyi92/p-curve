@@ -1,5 +1,14 @@
 # P-Curve — Benchmark Cards
 
+## Curve Playground — 2026-12-08
+
+- **Baseline:** static archived sovereign-curve viewer.
+- **Change:** original dependency-free Canvas sketch game with PNG export and replayable X intent link.
+- **Measure:** 14 exact archived nodes; UST 2s10s +27 bp; match gives 0.0 bp mean absolute gap; local Chromium DOM smoke checks for input, dragging, presets, guess/reveal, PNG download, share-link parsing and narrow viewport.
+- **Result:** local smoke checks PASS with injected page content and intercepted X intent; hosted Pages and actual X submission NOT_RUN. Repository CI status is tracked on the PR, not inferred from the smoke test.
+- **Trade-off:** dated data, visual connections only, unweighted node gap, no forecast claim or automatic posting; sharing a PNG requires manual attachment.
+- **Next Action:** check hosted route, live composer and user engagement.
+
 ## Six-market November edition — 2026-11-19
 
 - **Baseline:** four curves; CGB and UK source-only.
