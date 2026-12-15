@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0 — 2026-12-15 · Curve Research IDE & Data Engine
+
+- Seven static research views, including comparison, history, synthetic analytics,
+  source records, the existing Playground and a local notebook. Dark/light themes,
+  responsive panels and chart, note and Treasury node exports.
+- Opt-in US Treasury nominal daily XML collection, bounded retries, atomic cache,
+  lag and fallback flags, immutable local snapshots and a separate offline IDE build.
+- Reuses seven reviewed archive inputs; no new public market observations,
+  packaged runtime dependencies or calibration. See the [guide](docs/CURVE_IDE.md).
+
 ## Curve Playground — 2026-12-08 (Python package remains 0.2.1)
 
 - Add an independent, mobile-friendly curve-drawing game with the existing 14-node archived UST reference, presets, hide/reveal, and bp comparisons.
