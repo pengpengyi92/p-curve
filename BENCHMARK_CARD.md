@@ -1,5 +1,14 @@
 # P-Curve — Benchmark Cards
 
+## 0.3.0 · Research IDE & Data Engine · 2026-12-15
+
+- **Baseline:** 0.2.1 at 3993c7d: 93 passing tests, separate frozen charts and Playground. No integrated history, feed or browser analytics.
+- **Change:** Can a static, dependency-free viewer and opt-in daily adapter preserve the archives and reproduce the math without fetching at page load?
+- **Measure:** Seven pinned files; ten synthetic cases; synthetic Atom and failure fixtures; one separate January 2025 Treasury month. Chromium offline and loopback Pages-prefix QA at 1440, 390 and 320 px. Protocol and commands in the [guide](docs/CURVE_IDE.md).
+- **Result:** 107 Python tests pass. Public projection: 14 series, 20 dated records, 150,992 bytes. The real local sample had 21 rows, selected January 17 for January 20, exposed 13 nonmissing tenors and one missing tenor. Local IDE: 21 records; the public bundle stayed at 20. Chromium verified navigation, theme, layout, exports and chart/table consistency.
+- **Trade-off:** Embedded JSON duplicates selected data for offline reading. Scenarios are fixed. Two-month lookback and a calendar-age heuristic do not establish publication-time availability. Browser QA requires a local test browser. Relative performance, adoption, forecasting and economic value: UNMEASURED.
+- **Next Action:** maintainer review, hosted CI and Pages smoke before announcing. Require independent evidence for each additional source.
+
 ## Curve Playground — 2026-12-08
 
 - **Baseline:** static archived sovereign-curve viewer.

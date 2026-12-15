@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "reviewed_at": "2026-11-11",
+  "reviewed_at": "2026-12-15",
   "review_scope": "BOUNDED_PRIMARY_SOURCE_REVIEW_NOT_EXHAUSTIVE",
   "review_method": "Canonical repository metadata, current commit, pinned license text and implementation inspection; no execution or third-party code import.",
   "publication_gate": {
@@ -27,10 +27,12 @@
       "license_path": "LICENSE",
       "implementation_paths": [
         "openbb_platform/providers/ecb/openbb_ecb/models/yield_curve.py",
-        "openbb_platform/providers/federal_reserve/openbb_federal_reserve/models/yield_curve.py"
+        "openbb_platform/providers/federal_reserve/openbb_federal_reserve/models/yield_curve.py",
+        "openbb_platform/providers/federal_reserve/openbb_federal_reserve/models/treasury_rates.py"
       ],
       "covered_topics": [
-        "dated_sovereign_curve_archive"
+        "dated_sovereign_curve_archive",
+        "official_daily_rates_adapter"
       ],
       "relationship": "TOPIC_PRECEDENT_ONLY_NOT_DEPENDENCY_NOT_BENCHMARK",
       "code_copied": false,
@@ -81,7 +83,7 @@
     },
     {
       "id": "financepy",
-      "canonical_url": "https://github.com/domokane/FinancePy",
+      "canonical_url": "https://github.com/FinancePy-Org/FinancePy",
       "default_branch_at_review": "master",
       "reviewed_commit": "0b0dc17ab3bcdaa0a21ae73b734f2641c9e5cf41",
       "license_spdx": "GPL-3.0-or-later",
@@ -139,10 +141,13 @@
       "license_label": "Apache License 2.0 (pinned root LICENSE inspected)",
       "license_path": "LICENSE",
       "implementation_paths": [
-        "public/examples/ts/line-draggable.ts"
+        "public/examples/ts/line-draggable.ts",
+        "public/examples/ts/line-marker.ts",
+        "public/examples/ts/heatmap-cartesian.ts"
       ],
       "covered_topics": [
-        "interactive_curve_playground"
+        "interactive_curve_playground",
+        "archived_curve_workspace"
       ],
       "relationship": "TOPIC_PRECEDENT_ONLY_NOT_DEPENDENCY_NOT_BENCHMARK",
       "code_copied": false,
@@ -151,6 +156,16 @@
     }
   ],
   "topic_gates": [
+    {
+      "topic": "official_daily_rates_adapter",
+      "sources": ["openbb_curve_archive"],
+      "status": "PRECEDENT_FOUND"
+    },
+    {
+      "topic": "archived_curve_workspace",
+      "sources": ["echarts_draggable_line", "openbb_curve_archive"],
+      "status": "PRECEDENT_FOUND"
+    },
     {
       "topic": "dated_sovereign_curve_archive",
       "sources": [

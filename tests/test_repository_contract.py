@@ -27,6 +27,8 @@ INITIAL_TOPICS = {
     "key_rate_zero_node_risk",
     "dated_sovereign_curve_archive",
     "interactive_curve_playground",
+    "archived_curve_workspace",
+    "official_daily_rates_adapter",
 }
 
 

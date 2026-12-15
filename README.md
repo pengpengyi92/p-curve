@@ -1,6 +1,6 @@
 # P-Curve: The Open FICC Curve Research Lab
 
-[![Source package version](https://img.shields.io/badge/source%20version-0.2.1-2563eb?style=flat-square)](pyproject.toml)
+[![Source package version](https://img.shields.io/badge/source%20version-v0.3.0-2563eb?style=flat-square)](pyproject.toml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
 [![MIT code license](https://img.shields.io/github/license/pengpengyi92/p-curve?style=flat-square)](LICENSE)
 [![Offline CI](https://github.com/pengpengyi92/p-curve/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pengpengyi92/p-curve/actions/workflows/ci.yml)
@@ -11,6 +11,8 @@
 [![Open issues](https://img.shields.io/github/issues/pengpengyi92/p-curve?style=flat-square)](https://github.com/pengpengyi92/p-curve/issues)
 [![Curve Playground](https://img.shields.io/badge/playground-Draw%20your%20curve-7c3aed?style=flat-square)](https://pengpengyi92.github.io/p-curve/curve/playground/)
 [![GitHub discussions](https://img.shields.io/badge/community-Discussions-64748b?style=flat-square&logo=github)](https://github.com/pengpengyi92/p-curve/discussions)
+
+**[Open P-Curve Research IDE](https://pengpengyi92.github.io/p-curve/curve/ide/)** · [Offline entry](curve/ide/index.html) · [Quick start](#quick-start) · [Data Engine](docs/CURVE_IDE.md)
 
 <p align="center">
   <img src="assets/p-curve-ficc-lab.webp" alt="Xiao G and the FI, FX, and CMD agents studying schematic UST and CGB yield curves alongside CPI and GDP notes" width="100%">
@@ -29,11 +31,51 @@
 
 | Date | Update |
 | --- | --- |
+| 2026-12-15 | [v0.3.0: Research IDE & Data Engine](update/2026-12-15-curve-ide.md) · Compare dated curves, explore synthetic risk, and collect daily Treasury par observations locally. |
 | 2026-12-08 | [Curve Playground](https://pengpengyi92.github.io/p-curve/curve/playground/) — draw a curve, compare with the archived UST benchmark, save a PNG and share a replayable sketch. |
 | 2026-11-19 | [Global sovereign portfolio](#sovereign-curve-portfolio) — expanded dated observations and six regional/classification exhibits. |
 | 2026-11-14 | [Public FICC research and curve sharing](update/2026-11-14-public-ficc-research-and-curve-sharing.md) — open contribution tracks for people and AI-assisted researchers. |
 
 [Full changelog](CHANGELOG.md) · [Roadmap](TODO.md)
+
+## P-Curve Research IDE
+
+![Dark workspace comparing dated US Treasury, Japan and euro AAA yields](assets/ide-workspace.webp)
+
+### Features
+
+- Compare 14 sovereign series across 20 dated records. Inspect native tenors, sources, units and rights. Par, benchmark, zero and auction observations are not interchangeable pricing inputs.
+- Choose two dates in **History** for matched-tenor basis-point changes. UST and JGB each have three observations; both ECB series have two. No invented points.
+- Switch between ten synthetic NS/NSS scenarios, inspect discount factors, period forwards, PV and DV01, and record research questions with snapshot references.
+- Save charts as SVG or PNG, notes as Markdown, and cleared US Treasury nodes as CSV or JSON. The original Playground is also embedded.
+
+<details>
+<summary>History in light mode: US Treasury, November 13 to 17, 2026</summary>
+
+![Three archived Treasury dates, paired curves and a change table](assets/ide-history.webp)
+
+</details>
+
+### Quick start
+
+Open `curve/ide/index.html` from a checkout. No server, API key or network needed.
+For example, compare the 10Y Treasury par yield on November 13 and 17:
+5.150% to 5.100%, a **−5.0 bp** change. These are archived observations.
+
+### Data Engine architecture
+
+Official daily XML → opt-in adapter → local cache → normalization and validation
+→ rights gate → immutable snapshot → separate local IDE. The public IDE reads
+only [pinned archives](data/ide_sources.json). It never fetches the feed.
+
+```sh
+python scripts/build_ide.py
+python -m scripts.curve_engine --root ../curve-local --index json
+```
+
+**Documentation:** [Collection, offline replay and limits](docs/CURVE_IDE.md) ·
+[Python package](#run-it) · [Evidence](BENCHMARK_CARD.md) · [Roadmap](TODO.md) ·
+[Changelog](CHANGELOG.md). Next: review additional adapters individually, not a blanket feed rollout.
 
 ## 🎮 Curve Playground — draw your own yield curve
 

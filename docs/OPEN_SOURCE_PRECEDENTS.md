@@ -1,5 +1,21 @@
 # Open-source precedents and publication boundary
 
+## 0.3 candidate review | 2026-12-15
+
+Rechecked implementation blobs and license files at the following revisions.
+All are topic references, not copied code, dependencies or benchmark runs.
+No Rateslib code or data is used. A precedent is not permission to publish.
+
+- [OpenBB](https://github.com/openbq-org/OpenBB/blob/11290d8b468570cea64b5feb0225ad9cbf5228e0/openbb_platform/providers/ecb/openbb_ecb/models/yield_curve.py) ([license](https://github.com/openbq-org/OpenBB/blob/11290d8b468570cea64b5feb0225ad9cbf5228e0/LICENSE)): official dated adapters, plus [Treasury rates](https://github.com/openbq-org/OpenBB/blob/11290d8b468570cea64b5feb0225ad9cbf5228e0/openbb_platform/providers/federal_reserve/openbb_federal_reserve/models/treasury_rates.py); Federal Reserve provider, not the Treasury XML endpoint.
+- [nelson_siegel_svensson](https://github.com/luphord/nelson_siegel_svensson/blob/0cc9aea682e3e007d6cf08e028e07e7ca5157ed6/nelson_siegel_svensson/ns.py) ([license](https://github.com/luphord/nelson_siegel_svensson/blob/0cc9aea682e3e007d6cf08e028e07e7ca5157ed6/LICENSE)): given NS and NSS parameters, not fitting.
+- [QuantLib](https://github.com/lballabio/QuantLib/blob/cf74c9f657150750dfbf00ed6fd4c0768bc5ce36/ql/termstructures/yieldtermstructure.cpp) ([license](https://github.com/lballabio/QuantLib/blob/cf74c9f657150750dfbf00ed6fd4c0768bc5ce36/LICENSE.TXT)): discount and forward term structures; bond risk.
+- [FinancePy](https://github.com/FinancePy-Org/FinancePy/blob/0b0dc17ab3bcdaa0a21ae73b734f2641c9e5cf41/financepy/products/bonds/bond.py) ([license](https://github.com/FinancePy-Org/FinancePy/blob/0b0dc17ab3bcdaa0a21ae73b734f2641c9e5cf41/LICENSE)): bond valuation and sensitivity; repository now resolves to FinancePy-Org.
+- [echarts-examples](https://github.com/apache/echarts-examples/blob/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/line-draggable.ts) ([license](https://github.com/apache/echarts-examples/blob/88ca004030e999073a15303e5fe32462b8fefae2/LICENSE)): interactive line controls, [multi-series lines](https://github.com/apache/echarts-examples/blob/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/line-marker.ts) and [heatmap](https://github.com/apache/echarts-examples/blob/88ca004030e999073a15303e5fe32462b8fefae2/public/examples/ts/heatmap-cartesian.ts).
+
+Exact additional paths and license labels are in the JSON register. The
+IDE uses browser SVG, not ECharts. The only external art is a selection of
+Lucide UI icons, with the ISC and Feather MIT notices shipped with the IDE.
+
 Reviewed: 2026-11-11. Machine-readable record:
 [`data/open_source_precedents.json`](../data/open_source_precedents.json).
 

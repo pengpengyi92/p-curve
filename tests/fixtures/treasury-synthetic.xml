@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:d="http://schemas.microsoft.com/ado/2007/08/dataservices"
+      xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata">
+  <title>DailyTreasuryYieldCurveRateData</title>
+  <id>synthetic:offline-test-only</id>
+  <entry><content><m:properties>
+    <d:NEW_DATE>2025-01-21T00:00:00</d:NEW_DATE>
+    <d:BC_1MONTH>2.75</d:BC_1MONTH>
+    <d:BC_30YEAR>1.00</d:BC_30YEAR>
+  </m:properties></content></entry>
+  <entry><content><m:properties>
+    <d:NEW_DATE>2025-01-17T00:00:00</d:NEW_DATE>
+    <d:BC_1MONTH>-0.01</d:BC_1MONTH>
+    <d:BC_1_5MONTH>0.00</d:BC_1_5MONTH>
+    <d:BC_2MONTH m:null="true"/>
+    <d:BC_10YEAR>2.50</d:BC_10YEAR>
+    <d:BC_30YEARDISPLAY>3.50</d:BC_30YEARDISPLAY>
+  </m:properties></content></entry>
+</feed>

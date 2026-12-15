@@ -96,7 +96,10 @@ def check() -> list[str]:
         errors.append("public precedent must not imply export approval")
     sources = {s["id"]: s for s in precedents["sources"]}
     topics = {t["topic"]: t for t in precedents["topic_gates"]}
-    for topic in manifest["approved_topics"]:
+    declared = manifest["approved_topics"] + manifest.get("candidate_topics", [])
+    if set(declared) != set(topics) or len(declared) != len(set(declared)):
+        errors.append("manifest and reviewed precedent topics must match exactly")
+    for topic in declared:
         gate = topics.get(topic, {})
         if gate.get("status") != "PRECEDENT_FOUND" or not gate.get("sources"):
             errors.append(f"no reviewed precedent; HOLD: {topic}")

@@ -1,5 +1,14 @@
 # Verifiable priorities
 
+## P0 — Research IDE and Data Engine (2026-12-15)
+
+- [x] Exercise the offline IDE, Pages prefix, downloads, themes and narrow layouts in Chromium.
+- [x] Test #10 against a synthetic feed and check a separate local official sample.
+- [ ] Require maintainer review of the exact candidate, rights and new topics before a public PR.
+- [ ] Confirm hosted CI and the production IDE, existing Playground and public archive after merge.
+- [ ] P1: test Firefox/WebKit, keyboard resizing and longer histories. Retain native grids.
+- [ ] P1: review any further adapter conventions and redistribution evidence before enabling it.
+
 ## P1 — Curve Playground (2026-12-08)
 
 - [x] Add the standalone drawing game, archive comparison, PNG export, replayable X share link and navigation.
