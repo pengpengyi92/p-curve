@@ -1,5 +1,17 @@
 # P-Curve: The Open FICC Curve Research Lab
 
+[![Source package version](https://img.shields.io/badge/source%20version-0.2.1-2563eb?style=flat-square)](pyproject.toml)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white)](pyproject.toml)
+[![MIT code license](https://img.shields.io/github/license/pengpengyi92/p-curve?style=flat-square)](LICENSE)
+[![Offline CI](https://github.com/pengpengyi92/p-curve/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pengpengyi92/p-curve/actions/workflows/ci.yml)
+[![Curve site](https://img.shields.io/badge/site-Curve%20Lab-0d9488?style=flat-square&logo=githubpages&logoColor=white)](https://pengpengyi92.github.io/p-curve/curve/)
+
+[![GitHub stars](https://img.shields.io/github/stars/pengpengyi92/p-curve?style=flat-square)](https://github.com/pengpengyi92/p-curve/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/pengpengyi92/p-curve?style=flat-square)](https://github.com/pengpengyi92/p-curve/forks)
+[![Open issues](https://img.shields.io/github/issues/pengpengyi92/p-curve?style=flat-square)](https://github.com/pengpengyi92/p-curve/issues)
+[![Curve Playground](https://img.shields.io/badge/playground-Draw%20your%20curve-7c3aed?style=flat-square)](https://pengpengyi92.github.io/p-curve/curve/playground/)
+[![GitHub discussions](https://img.shields.io/badge/community-Discussions-64748b?style=flat-square&logo=github)](https://github.com/pengpengyi92/p-curve/discussions)
+
 <p align="center">
   <img src="assets/p-curve-ficc-lab.webp" alt="Xiao G and the FI, FX, and CMD agents studying schematic UST and CGB yield curves alongside CPI and GDP notes" width="100%">
   <br>
@@ -10,6 +22,18 @@
 
 **[一键打开 Curve 总览](https://pengpengyi92.github.io/p-curve/curve/)** ·
 [HTML source](curve/index.html) · [Local one-click](curve/OPEN_OVERVIEW.cmd)
+
+[Quick start](#run-it) · [Curve Playground](#-curve-playground--draw-your-own-yield-curve) · [Global curves](#global-sovereign-yield-curves) · [Curve archive](curve/README.md) · [Contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
+
+## News
+
+| Date | Update |
+| --- | --- |
+| 2026-12-08 | [Curve Playground](https://pengpengyi92.github.io/p-curve/curve/playground/) — draw a curve, compare with the archived UST benchmark, save a PNG and share a replayable sketch. |
+| 2026-11-19 | [Global sovereign portfolio](#sovereign-curve-portfolio) — expanded dated observations and six regional/classification exhibits. |
+| 2026-11-14 | [Public FICC research and curve sharing](update/2026-11-14-public-ficc-research-and-curve-sharing.md) — open contribution tracks for people and AI-assisted researchers. |
+
+[Full changelog](CHANGELOG.md) · [Roadmap](TODO.md)
 
 ## 🎮 Curve Playground — draw your own yield curve
 
